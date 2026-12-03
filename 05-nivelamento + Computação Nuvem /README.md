@@ -1,10 +1,8 @@
-Nivelamento 05 — Linha de Comando Windows & Linux + Introdução à Computação em Nuvem
-
-Fundamentos do terminal para estudantes de TI, com introdução à linha de comando dos sistemas Windows e Linux.
+# Nivelamento 05 — Linha de Comando Windows & Linux + Introdução à Computação em Nuvem
 
 ## 📚 Material da aula
 
-- [Apostila — Linha de Comando Windows & Linux (PDF)](NOME-EXATO-DO-PDF.pdf)
+- [Apostila — Linha de Comando Windows & Linux e Introdução à Computação em Nuvem (PDF)](NOME-EXATO-DO-PDF.pdf)
 
 ## 🎥 Gravação da aula
 
@@ -13,8 +11,7 @@ Fundamentos do terminal para estudantes de TI, com introdução à linha de coma
 ## 📖 Material complementar
 
 - [Vídeo complementar 01 — Linha de Comando Windows & Linux](LINK-DO-VIDEO-01)
-- [Vídeo complementar 02 — Linha de Comando Windows & Linux](LINK-DO-VIDEO-02)
-- [Vídeo complementar 03 — Linha de Comando Windows & Linux](LINK-DO-VIDEO-03)
+- [Vídeo complementar 02 — Introdução à Computação em Nuvem](LINK-DO-VIDEO-02)
 
 ---
 
