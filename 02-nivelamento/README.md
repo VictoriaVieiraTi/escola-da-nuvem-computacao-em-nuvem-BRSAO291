@@ -4,7 +4,7 @@ Segunda aula de nivelamento do curso de Computação em Nuvem da Escola da Nuvem
 
 ## 📚 Material da aula
 
-- [Apostila — Máquinas Virtuais e Containers (PDF)](./nivelamento-02-maquinas-virtuais-e-containers.pdf)
+- [Apostila — Máquinas Virtuais e Containers (PDF)](./Nivelamento 2_ Máquinas Virtuais e Containers.pdf)
 
 
 ## 📖 Material complementar
