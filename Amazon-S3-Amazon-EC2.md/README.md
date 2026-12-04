@@ -4,7 +4,7 @@ Aula sobre dois importantes serviços da AWS: Amazon S3, utilizado para armazena
 
 ## 📚 Material da aula
 
-- [Material — Amazon S3 + Amazon EC2](amazon-s3-amazon-ec2.md)
+- [Material — Amazon S3 + Amazon EC2](https://github.com/VictoriaVieiraTi/escola-da-nuvem-computacao-em-nuvem-BRSAO291/blob/main/Amazon-S3-Amazon-EC2.md/_Amazon_EC2.pdf)
 
 ## 🎥 Gravação da aula
 
