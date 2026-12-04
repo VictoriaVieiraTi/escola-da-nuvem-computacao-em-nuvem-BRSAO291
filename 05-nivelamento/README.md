@@ -2,18 +2,12 @@
 
 ## 📚 Material da aula
 
-- [Apostila — Linha de Comando Windows & Linux e Introdução à Computação em Nuvem (PDF)](NOME-EXATO-DO-PDF.pdf)
+- [Apostila — Linha de Comando Windows & Linux e Introdução à Computação em Nuvem (PDF)](https://github.com/VictoriaVieiraTi/escola-da-nuvem-computacao-em-nuvem-BRSAO291/blob/d7b1b8154e7ca36524c3a6f77f6da1b41d357221/05-nivelamento/Nivelamento%205%20-%20Linha%20de%20Comando%20Windows%20e%20Linux.pdf)
 
 ## 🎥 Gravação da aula
 
-- [Assistir à gravação — Nivelamento 05](LINK-DA-GRAVACAO)
+- [Assistir à gravação — Nivelamento 05](https://www.awesomescreenshot.com/video/58275300?key=fa7ceb6d2d455b6e9112d7e7ba870b5a)
 
-## 📖 Material complementar
-
-- [Vídeo complementar 01 — Linha de Comando Windows & Linux](LINK-DO-VIDEO-01)
-- [Vídeo complementar 02 — Introdução à Computação em Nuvem](LINK-DO-VIDEO-02)
-
----
 
 **Curso:** Computação em Nuvem  
 **Módulo:** Nivelamento  
