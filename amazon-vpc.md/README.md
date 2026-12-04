@@ -4,7 +4,7 @@ Introdução ao Amazon VPC, serviço da AWS que permite criar uma rede virtual p
 
 ## 📚 Material da aula
 
-- [Material — Amazon VPC](amazon-vpc.md)
+- [Material — Amazon VPC](https://github.com/VictoriaVieiraTi/escola-da-nuvem-computacao-em-nuvem-BRSAO291/blob/main/amazon-vpc.md/NOTION_Redes_na_AWS.pdf)
 
 ## 🎥 Gravação da aula
 
