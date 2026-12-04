@@ -10,12 +10,6 @@ Terceira aula do módulo de nivelamento do Curso Técnico de TI da Escola da Nuv
 
 - [Assistir à gravação — Nivelamento 03](https://www.awesomescreenshot.com/video/58211516?key=bd398dfdf3e2d85b6841e1eb258c35d0)
 
-## 📖 Material complementar
-
-- [Vídeo complementar 01 — YouTube](https://www.youtube.com/watch?v=jLYSmtDGF-k&authuser=0)
-- [Vídeo complementar 02 — YouTube](https://www.youtube.com/watch?v=A-hNZjcaS-Q&authuser=0)
-
----
 
 **Curso:** Computação em Nuvem  
 **Módulo:** Nivelamento  
