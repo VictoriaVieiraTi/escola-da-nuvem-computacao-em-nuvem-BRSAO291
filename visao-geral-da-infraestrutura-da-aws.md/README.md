@@ -4,7 +4,7 @@ Introdução à infraestrutura global da Amazon Web Services (AWS), conhecendo s
 
 ## 📚 Material da aula
 
-- [Material — Visão Geral da Infraestrutura da AWS](visao-geral-da-infraestrutura-da-aws.md)
+- [Material — Visão Geral da Infraestrutura da AWS](https://github.com/VictoriaVieiraTi/escola-da-nuvem-computacao-em-nuvem-BRSAO291/blob/main/visao-geral-da-infraestrutura-da-aws.md/_Vis%C3%A3o_geral_da_infraestrutura_da_AWS.pdf)
 
 ## 🎥 Gravação da aula
 
