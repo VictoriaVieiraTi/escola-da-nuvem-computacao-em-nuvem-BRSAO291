@@ -4,7 +4,7 @@ Introdução ao Amazon EC2, serviço da AWS que permite criar e utilizar servido
 
 ## 📚 Material da aula
 
-- [Material — Amazon EC2](amazon-ec2.md)
+- [Material — Amazon EC2](https://github.com/VictoriaVieiraTi/escola-da-nuvem-computacao-em-nuvem-BRSAO291/blob/main/amazon-ec2.md/_Amazon_EC2.pdf)
 
 ## 🎥 Gravação da aula
 
