@@ -12,7 +12,7 @@ Introdução ao Amazon EC2, serviço da AWS que permite criar e utilizar servido
 
 ## 📖 Material complementar
 
-- [Vídeo complementar Lab 11  ](https://www.youtube.com/watch?v=x2Z76OjmwCg)
+- [Vídeo complementar - Lab 11  ](https://www.youtube.com/watch?v=x2Z76OjmwCg)
 
 ---
 
