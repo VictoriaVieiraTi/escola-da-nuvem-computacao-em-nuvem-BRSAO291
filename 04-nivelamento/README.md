@@ -4,7 +4,7 @@ Fundamentos de endereçamento IP, modelo OSI, protocolos e topologias de rede pa
 
 ## 📚 Material da aula
 
-- [Apostila — IP, Protocolos e Redes (PDF)](NOME-EXATO-DO-PDF.pdf)
+- [Apostila — IP, Protocolos e Redes (PDF)](https://github.com/VictoriaVieiraTi/escola-da-nuvem-computacao-em-nuvem-BRSAO291/blob/main/04-nivelamento/Nivelamento%204%20%E2%80%94%20IP%2C%20Protocolos%20e%20Redes.pdf)
 
 ## 🎥 Gravação da aula
 
@@ -12,9 +12,10 @@ Fundamentos de endereçamento IP, modelo OSI, protocolos e topologias de rede pa
 
 ## 📖 Material complementar
 
-- [Vídeo complementar 01 — IP, Protocolos e Redes](LINK-DO-VIDEO-01)
-- [Vídeo complementar 02 — IP, Protocolos e Redes](LINK-DO-VIDEO-02)
-- [Vídeo complementar 03 — IP, Protocolos e Redes](LINK-DO-VIDEO-03)
+- [Vídeo complementar 01 — O Que é Rede de Computador ?!](https://www.youtube.com/watch?v=jLYSmtDGF-k&authuser=0)
+
+  
+- [Vídeo complementar 02 — Como funcionam a INTERNET e a WEB?](https://www.youtube.com/watch?v=A-hNZjcaS-Q&authuser=0)
 
 ---
 
