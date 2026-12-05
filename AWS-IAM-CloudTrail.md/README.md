@@ -8,14 +8,14 @@ O AWS CloudTrail registra atividades realizadas na conta AWS, permitindo acompan
 
 ## 📚 Material da aula
 
-- [Material — AWS IAM + AWS CloudTrail](aws-iam-cloudtrail.md)
+- [Material — AWS IAM ](https://github.com/VictoriaVieiraTi/escola-da-nuvem-computacao-em-nuvem-BRSAO291/blob/main/AWS-IAM-CloudTrail.md/AWS_IAM.pdf)
 
-- [Material — AWS IAM + AWS CloudTrail](aws-iam-cloudtrail.md)
+- [Material — AWS CloudTrail](https://github.com/VictoriaVieiraTi/escola-da-nuvem-computacao-em-nuvem-BRSAO291/blob/main/AWS-IAM-CloudTrail.md/AWS_IAM.pdf)
 
 
 ## 🎥 Gravação da aula
 
-- [Assistir à gravação — AWS IAM + AWS CloudTrail](LINK-DA-GRAVACAO)
+- [Assistir à gravação — AWS IAM + AWS CloudTrail](https://www.awesomescreenshot.com/video/58835647?key=7c40aa03ba712dc01bc96ab5b18d9ec5)
 
 ## 📖 Material complementar
 
