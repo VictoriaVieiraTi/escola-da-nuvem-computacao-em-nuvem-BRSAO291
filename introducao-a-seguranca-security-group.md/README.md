@@ -4,7 +4,9 @@ Introdução aos conceitos fundamentais de segurança na AWS, com foco nos grupo
 
 ## 📚 Material da aula
 
-- [Material — Introdução à Segurança + Security Group](introducao-a-seguranca-security-group.md)
+- [Material — Introdução à Segurança + Security Group](https://github.com/VictoriaVieiraTi/escola-da-nuvem-computacao-em-nuvem-BRSAO291/blob/main/introducao-a-seguranca-security-group.md/Introducao_Seguranca_AWS.pdf)
+-  [Material — Security Group](https://github.com/VictoriaVieiraTi/escola-da-nuvem-computacao-em-nuvem-BRSAO291/blob/main/introducao-a-seguranca-security-group.md/Security_Group.pdf)
+
 
 ## 🎥 Gravação da aula
 
